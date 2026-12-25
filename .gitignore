@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local secrets & personal data (never commit)
+.env
+*.local.json
+*.pdf
+*.xlsx
+*.xls
+*.csv
+*.txt
+!requirements.txt
+
+# OS
+.DS_Store
+Thumbs.db
