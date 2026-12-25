@@ -13,6 +13,21 @@ Reconcile monthly credit card PDF statements against the user's expense tracker
 workbook, verify the final payable amount, flag discrepancies or misattributed
 entries, and report the exact row to place each `<card> statement end` marker.
 
+## How to Use
+
+1. **Prerequisites (one-time):**
+   - Python 3.10+ with PyMuPDF installed (`python -m pip install pymupdf`).
+   - Install the skill globally by running `.\install.ps1` from the repo root.
+2. **Monthly setup:**
+   - Download your password-protected credit card statement PDFs into `~/Downloads/statements`.
+   - Keep your expense tracker at `~/Downloads/reconciliation/expense_sheet.xlsx`.
+3. **Run in Antigravity:**
+   - Prompt the agent with something like:
+     - *"Reconcile my credit card statements for this month"*
+     - *"Check the new statement I dropped in Downloads/statements against my expense sheet"*
+   - Provide each PDF's password when prompted (passwords are never saved).
+   - After each statement is checked, add the reported `<card> statement end` marker to column `G` in your sheet so next month's run starts cleanly from that row.
+
 ## Default Locations
 
 - **Statements folder:** `~/Downloads/statements`

@@ -20,6 +20,6 @@ Once installed, Antigravity will automatically discover these skills from any wo
 
 ## Adding a New Skill
 
-1. Create a new directory under `skills/<skill-name>/` with a `SKILL.md` file (including YAML `name` and `description` frontmatter) and optional `scripts/` or `references/`.
+1. Create a new directory under `skills/<skill-name>/` with a `SKILL.md` file (including YAML `name` and `description` frontmatter, a **How to Use** section, and step-by-step instructions) plus optional `scripts/` or `references/`.
 2. Run `.\install.ps1` to sync it globally.
 3. Commit and push to this repo.
